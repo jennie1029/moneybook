@@ -7,12 +7,12 @@
   <meta name="apple-mobile-web-app-title" content="Moneybook">
   <link rel="apple-touch-icon" sizes="180x180" href="https://jennie1029.github.io/moneybook/icon-180.png">
   <title>Moneybook</title>
-  <style>
-    html, body { margin: 0; padding: 0; width: 100%; height: 100dvh; overflow: hidden; }
-    iframe { width: 100%; height: 100dvh; border: 0; display: block; }
-  </style>
 </head>
-<body>
-  <iframe src="https://script.google.com/macros/s/AKfycbxZuOjEsDVsellhNRnF6_2v-EDOJIeIOcTMjEDmZO5_XKZXFUyrm5foDZN6DpB7OTW_iw/exec" allow="clipboard-write"></iframe>
+<body style="font-family:sans-serif;display:grid;place-items:center;height:100dvh;margin:0;background:#f4f6f7;">
+  <a id="go" href="https://你的GAS網址/exec" style="padding:14px 24px;background:#24a8a8;color:#fff;text-decoration:none;border-radius:12px;font-weight:700;">開啟 Moneybook</a>
+  <script>
+    // 若在一般分頁可直接導向；在部分 PWA 視窗則改用外部開啟避免被擋
+    location.replace(document.getElementById('go').href);
+  </script>
 </body>
 </html>
